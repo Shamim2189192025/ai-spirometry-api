@@ -1,0 +1,21 @@
+{
+    "features": [
+        "Age",
+        "Sex",
+        "Height",
+        "Weight",
+        "FEV1",
+        "FVC",
+        "FEV1/FVC Ratio",
+        "PEF"
+    ],
+    "threshold": 0.09465444087982178,
+    "sex_mapping": {
+        "Female": 0,
+        "Male": 1
+    },
+    "label_mapping": {
+        "0": "Obstructive",
+        "1": "Non-obstructive"
+    }
+}
