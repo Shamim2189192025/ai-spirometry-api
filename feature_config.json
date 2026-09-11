@@ -4,18 +4,23 @@
         "Sex",
         "Height",
         "Weight",
-        "FEV1",
-        "FVC",
-        "FEV1/FVC Ratio",
-        "PEF"
+        "Baseline_FEV1_L",
+        "Baseline_FVC_L",
+        "Baseline_FEV1_FVC_Ratio",
+        "Baseline_PEF_Ls"
     ],
-    "threshold": 0.09465444087982178,
+    "threshold": 0.74,
     "sex_mapping": {
         "Female": 0,
         "Male": 1
     },
     "label_mapping": {
-        "0": "Obstructive",
-        "1": "Non-obstructive"
-    }
+        "0": "Non-obstructive",
+        "1": "Obstructive"
+    },
+    "target": "Obstruction_5th_Segmented",
+    "model_type": "XGBoost",
+    "SMOTE": false,
+    "class_weighting": true,
+    "OOD_check": true
 }
